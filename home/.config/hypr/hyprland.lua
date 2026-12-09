@@ -865,3 +865,13 @@ hl.layer_rule({
 --  be missing afterwards.
 -- ==========================================================================
 pcall(dofile, os.getenv("HOME") .. "/.config/hypr/efectos.lua")
+
+-- Kishu279 Local Changes
+
+-- Local Switching Tabs
+hl.bind("ALT + TAB", hl.dsp.window.cycle_next())
+hl.bind("ALT + SHIFT + TAB", hl.dsp.window.cycle_next("prev"))
+-- with group changes
+hl.bind(mainMod .. " + T", hl.dsp.group.toggle())
+hl.bind("ALT + TAB", hl.dsp.group.next())
+hl.bind("ALT + SHIFT + TAB", hl.dsp.group.prev())
