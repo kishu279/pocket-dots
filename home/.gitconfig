@@ -27,3 +27,6 @@
 # your own file wins over anything set above.
 [include]
 	path = ~/.gitconfig.local
+[user]
+	email = souravpoddar93042@gmail.com
+	name = kishu279
